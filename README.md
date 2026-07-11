@@ -2,7 +2,7 @@
 
 Site pessoal para apresentar minha trajetória como desenvolvedor Full-Stack (foco em Front-End) e reunir os principais projetos que já desenvolvi.
 
-**Acesse:** [portfoliosakaue-l16o.vercel.app](https://portfoliosakaue-l16o.vercel.app/)
+**Acesse:** [portfoliovinislvleite.vercel.app](https://portfoliovinislvleite.vercel.app/)
 
 ## Sobre
 
@@ -48,6 +48,6 @@ Publicado na [Vercel](https://vercel.com/), com deploy automático a partir da b
 
 ## Contato
 
-- contato.vinips25@outlook.com
-- [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
-- [GitHub](https://github.com/vinislvleite)
+- E-mail: contato.vinips25@outlook.com
+- LinkedIn: [Vinícius Leite](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
+- GitHub: [vinislvleite](https://github.com/vinislvleite)
