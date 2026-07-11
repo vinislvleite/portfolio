@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Vinícius Leite | Portfólio
 
-## Getting Started
+Site pessoal para apresentar minha trajetória como desenvolvedor Full-Stack (foco em Front-End) e reunir os principais projetos que já desenvolvi.
 
-First, run the development server:
+**Acesse:** [portfoliosakaue-l16o.vercel.app](https://portfoliosakaue-l16o.vercel.app/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Sobre
+
+Estudante de Desenvolvimento de Software Multiplataforma (DSM) na FATEC São José dos Campos e desenvolvedor na equipe KernelPanic, atuando em sistemas de gestão empresarial com Java Spring Boot (microsserviços) e React/Next.js.
+
+Este portfólio reúne:
+
+- Apresentação pessoal e stack de tecnologias
+- Projetos acadêmicos e profissionais, incluindo sistemas desenvolvidos para clientes reais em parceria com a FATEC
+- Formas de contato (e-mail, telefone, GitHub e LinkedIn)
+
+## Tecnologias utilizadas
+
+- [Next.js](https://nextjs.org/)
+- React
+- CSS Modules
+- Tema dark, layout responsivo
+
+## Estrutura
+
+```
+frontend/
+├── app/
+│   ├── page.js          # Home
+│   ├── introducao/       # Sobre mim
+│   └── projetos/         # Vitrine de projetos
+└── ...
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Rodando localmente
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
+Publicado na [Vercel](https://vercel.com/), com deploy automático a partir da branch `main`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contato
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- contato.vinips25@outlook.com
+- [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
+- [GitHub](https://github.com/vinislvleite)
