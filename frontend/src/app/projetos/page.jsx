@@ -178,12 +178,8 @@ export default function ProjetosPage() {
               projeto.destaque ? styles.caseCardFeatured : ""
             }`}
           >
-            {/* Top Header */}
             <div className={styles.caseTopBar}>
               <div className={styles.metaBadges}>
-                {projeto.destaque && (
-                  <span className={styles.highlightBadge}>{projeto.badge}</span>
-                )}
                 <span className={styles.semesterBadge}>{projeto.semestre}</span>
                 <span className={styles.partnerBadge}>
                   Parceiro: <strong>{projeto.parceiro}</strong>
@@ -230,7 +226,6 @@ export default function ProjetosPage() {
               </div>
             </div>
 
-            {/* Interactive Carousel */}
             <ProjectCarousel
               imagens={projeto.imagens}
               legendas={projeto.legendasImagens}
@@ -240,7 +235,6 @@ export default function ProjetosPage() {
               }
             />
 
-            {/* 4-Pillar Engineering Breakdown */}
             <div className={styles.pillarsGrid}>
               <div className={styles.pillarBox}>
                 <div className={styles.pillarHeader}>
@@ -275,7 +269,6 @@ export default function ProjetosPage() {
               </div>
             </div>
 
-            {/* Personal Engineering Contributions */}
             {projeto.minhaAtuacao && (
               <div className={styles.contributionBox}>
                 <div className={styles.contributionTitleRow}>
@@ -290,7 +283,6 @@ export default function ProjetosPage() {
               </div>
             )}
 
-            {/* Soft Skills Applied */}
             <div className={styles.softSkillsSection}>
               <div className={styles.softSkillsHeader}>
                 <h3>Soft Skills Desenvolvidas</h3>
@@ -308,7 +300,6 @@ export default function ProjetosPage() {
         ))}
       </div>
 
-      {/* Fullscreen Lightbox */}
       {lightbox && (
         <div
           className={styles.lightboxOverlay}

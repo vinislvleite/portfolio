@@ -4,7 +4,6 @@
   padding: 2.5rem 1.5rem 2rem;
 }
 
-/* HERO */
 .heroSection {
   padding: 2.2rem 0 3.2rem;
   max-width: 920px;
@@ -29,7 +28,6 @@
   margin: 0 0 1.35rem;
 }
 
-/* Zero-layout-shift Typewriter */
 .typewriterWrap {
   display: inline-grid;
   vertical-align: baseline;
@@ -174,7 +172,6 @@
   background: rgba(147, 51, 234, 0.12);
 }
 
-/* BENTO GRID */
 .bentoGrid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -199,7 +196,6 @@
   border-color: rgba(192, 132, 252, 0.4);
 }
 
-/* Cell 1: Flagship */
 .bentoFlagship {
   grid-column: span 8;
   display: grid;
@@ -225,19 +221,6 @@
   align-items: center;
   gap: 0.55rem;
   margin-bottom: 0.9rem;
-}
-
-.newBadge {
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.25rem 0.65rem;
-  border-radius: 999px;
-  background: rgba(168, 85, 247, 0.2);
-  border: 1px solid rgba(192, 132, 252, 0.45);
-  color: #f3e8ff;
 }
 
 .partnerTag {
@@ -391,7 +374,6 @@
   display: block;
 }
 
-/* Cell 2: Terminal */
 .bentoTerminal {
   grid-column: span 4;
   display: flex;
@@ -483,7 +465,6 @@
   background: rgba(168, 85, 247, 0.03);
 }
 
-/* Cell 3: Metrics */
 .bentoMetrics {
   grid-column: span 5;
   padding: 1.6rem;
@@ -535,7 +516,6 @@
   color: #a1a1aa;
 }
 
-/* Cell 4: Stack Arsenal */
 .bentoStack {
   grid-column: span 7;
   padding: 1.6rem;
@@ -604,7 +584,6 @@
   font-size: 1rem;
 }
 
-/* MORE PROJECTS STRIP */
 .moreProjectsSection {
   margin-bottom: 4.5rem;
 }
@@ -777,7 +756,6 @@
   color: #ffffff;
 }
 
-/* CONTACT BANNER */
 .contactBanner {
   border-radius: 24px;
   padding: 2.4rem;

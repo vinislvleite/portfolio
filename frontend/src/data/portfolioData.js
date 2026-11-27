@@ -44,7 +44,6 @@ export const meusProjetos = [
     parceiro: "Tecsus",
     equipe: "Equipe Vulture",
     destaque: true,
-    badge: "Novo • Destaque 2026",
     categorias: ["Full-Stack", "IoT & Dados", "Node / Next.js"],
     titulo: "AgroClima 360 — Monitoramento Meteorológico IoT",
     subtitulo:
@@ -160,7 +159,6 @@ export const meusProjetos = [
     parceiro: "GSW Soluções Integradas",
     equipe: "Equipe KernelPanic",
     destaque: true,
-    badge: "Microsserviços Corporativos",
     categorias: ["Full-Stack", "Java / Spring", "Node / Next.js"],
     titulo: "Sistema de Apontamento de Horas — GSW",
     subtitulo:
@@ -239,7 +237,6 @@ export const meusProjetos = [
     parceiro: "Newe Log",
     equipe: "Equipe KernelPanic",
     destaque: false,
-    badge: "CRM & Operações",
     categorias: ["Full-Stack", "Node / Next.js"],
     titulo: "Sistema CRM — Newe Log",
     subtitulo:
@@ -303,7 +300,6 @@ export const meusProjetos = [
     parceiro: "Dados Públicos Comex Stat / SP",
     equipe: "Equipe KernelPanic",
     destaque: false,
-    badge: "Data Analytics & Cloud",
     categorias: ["IoT & Dados", "Full-Stack"],
     titulo: "Portal de Análise de Dados — Balança Comercial SP",
     subtitulo:

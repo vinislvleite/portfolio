@@ -119,7 +119,6 @@ export default function HomePage() {
 
   return (
     <main className={styles.pageWrap}>
-      {/* HERO SECTION */}
       <section className={styles.heroSection}>
         <p className={styles.heroEyebrow}>DESENVOLVEDOR FULL-STACK • FRONT-END</p>
 
@@ -155,13 +154,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* BENTO GRID SECTION */}
       <section className={styles.bentoGrid} aria-label="Destaques do portfólio">
-        {/* BENTO 1: Flagship Project (AgroClima 360) */}
         <article className={`${styles.bentoCard} ${styles.bentoFlagship}`}>
           <div className={styles.flagshipContent}>
             <div className={styles.flagshipMetaRow}>
-              <span className={styles.newBadge}>{projetoDestaque.badge}</span>
               <span className={styles.partnerTag}>
                 {projetoDestaque.semestre} • Parceiro: {projetoDestaque.parceiro}
               </span>
@@ -218,7 +214,6 @@ export default function HomePage() {
           </Link>
         </article>
 
-        {/* BENTO 2: Interactive Developer Terminal */}
         <article className={`${styles.bentoCard} ${styles.bentoTerminal}`}>
           <div className={styles.terminalHeader}>
             <div className={styles.terminalDots}>
@@ -286,7 +281,6 @@ export default function HomePage() {
           </div>
         </article>
 
-        {/* BENTO 3: Metrics Cell */}
         <article className={`${styles.bentoCard} ${styles.bentoMetrics}`}>
           <div className={styles.cardEyebrow}>IMPACTO EM NÚMEROS</div>
           <div className={styles.metricsInnerGrid}>
@@ -302,7 +296,6 @@ export default function HomePage() {
           </div>
         </article>
 
-        {/* BENTO 4: Tech Stack Arsenal */}
         <article className={`${styles.bentoCard} ${styles.bentoStack}`}>
           <div className={styles.stackHeaderRow}>
             <div>
@@ -332,7 +325,6 @@ export default function HomePage() {
         </article>
       </section>
 
-      {/* OTHER FEATURED PROJECTS STRIP */}
       <section className={styles.moreProjectsSection}>
         <div className={styles.sectionHeader}>
           <div>
@@ -399,7 +391,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* DIRECT CONTACT CALLOUT */}
       <section className={styles.contactBanner}>
         <div className={styles.contactBannerText}>
           <span className={styles.sectionEyebrow}>CONEXÃO DIRETA</span>

@@ -7,14 +7,7 @@
 <br />
 <br />
 
-[![Acessar Portfólio](https://img.shields.io/badge/Acessar_Portf%C3%B3lio-portfoliovinislvleite.vercel.app-9333ea?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliovinislvleite.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vin%C3%ADcius_Leite-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
-[![GitHub](https://img.shields.io/badge/GitHub-@vinislvleite-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinislvleite)
-[![E-mail](https://img.shields.io/badge/E--mail-contato.vinips25%40outlook.com-18181b?style=for-the-badge&logo=microsoftoutlook&logoColor=c084fc)](mailto:contato.vinips25@outlook.com)
-
-<br />
-
-[**Preview**](#preview-da-aplicação) &nbsp;•&nbsp; [**Diferenciais**](#arquitetura-de-experiência--ui) &nbsp;•&nbsp; [**Projetos Reais**](#projetos-documentados) &nbsp;•&nbsp; [**Stack Técnica**](#ecossistema-técnico) &nbsp;•&nbsp; [**Estrutura**](#arquitetura-do-repositório) &nbsp;•&nbsp; [**Como Rodar**](#como-executar-localmente)
+[**Acessar Portfólio Online**](https://portfoliovinislvleite.vercel.app/) &nbsp;•&nbsp; [**Preview**](#preview-da-aplicação) &nbsp;•&nbsp; [**Diferenciais**](#arquitetura-de-experiência--ui) &nbsp;•&nbsp; [**Projetos Reais**](#projetos-documentados) &nbsp;•&nbsp; [**Stack Técnica**](#ecossistema-técnico) &nbsp;•&nbsp; [**Como Rodar**](#como-executar-localmente)
 
 </div>
 
@@ -185,16 +178,9 @@ portfolio/
 ### Instalação e execução
 
 ```bash
-# 1. Clone o repositório
 git clone https://github.com/vinislvleite/portfolio.git
-
-# 2. Acesse a pasta da aplicação Front-End
 cd portfolio/frontend
-
-# 3. Instale as dependências
 npm install
-
-# 4. Inicie o servidor de desenvolvimento
 npm run dev
 ```
 
@@ -209,16 +195,15 @@ Acesse **`http://localhost:3000`** no navegador.
 
 ---
 
+## Contato
+
+- **Portfólio:** [portfoliovinislvleite.vercel.app](https://portfoliovinislvleite.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/vinícius-leite-4792b02ba](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
+- **GitHub:** [github.com/vinislvleite](https://github.com/vinislvleite)
+- **E-mail:** [contato.vinips25@outlook.com](mailto:contato.vinips25@outlook.com)
+
+---
+
 <div align="center">
-
-### Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-9333ea?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
-[![GitHub](https://img.shields.io/badge/GitHub-Seguir-18181b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinislvleite)
-[![Portfólio](https://img.shields.io/badge/Web-Ver_Portf%C3%B3lio_Ao_Vivo-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliovinislvleite.vercel.app/)
-
-<br />
-
-<sub>Desenvolvido por <strong>Vinícius Leite</strong> • FATEC São José dos Campos — SP</sub>
-
+  <sub>Desenvolvido por <strong>Vinícius Leite</strong> • FATEC São José dos Campos — SP</sub>
 </div>

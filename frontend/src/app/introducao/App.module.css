@@ -35,7 +35,6 @@
   color: #a1a1aa;
 }
 
-/* OVERVIEW BENTO */
 .overviewGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -76,7 +75,6 @@
   color: #f3e8ff;
 }
 
-/* SECTIONS */
 .section {
   margin-bottom: 4.25rem;
   scroll-margin-top: 6rem;
@@ -104,7 +102,6 @@
   color: #faf5ff;
 }
 
-/* SKILLS GRID */
 .skillsGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -169,7 +166,6 @@
   flex-shrink: 0;
 }
 
-/* TIMELINE */
 .timeline {
   position: relative;
   padding-left: 2rem;
@@ -255,7 +251,6 @@
   color: #a1a1aa;
 }
 
-/* CERTIFICATIONS */
 .certGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -353,7 +348,6 @@
   color: #a1a1aa;
 }
 
-/* EVENTS */
 .eventsGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

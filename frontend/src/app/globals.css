@@ -39,7 +39,6 @@ body {
   color: #ffffff;
 }
 
-/* Ambient purple aurora & subtle architectural grid */
 .portfolio-backdrop {
   position: fixed;
   inset: 0;
@@ -66,7 +65,6 @@ nextjs-portal {
   display: none;
 }
 
-/* Custom sleek purple scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;

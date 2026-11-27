@@ -32,7 +32,6 @@ import {
 export default function IntroducaoPage() {
   return (
     <main className={styles.pageWrap}>
-      {/* HEADER */}
       <header className={styles.header}>
         <span className={styles.eyebrow}>SOBRE MIM</span>
         <h1 className={styles.title}>Minha trajetória</h1>
@@ -43,7 +42,6 @@ export default function IntroducaoPage() {
         </p>
       </header>
 
-      {/* BENTO OVERVIEW CARDS */}
       <section className={styles.overviewGrid}>
         <article className={styles.bentoCard}>
           <h2>Formação</h2>
@@ -79,7 +77,6 @@ export default function IntroducaoPage() {
         </article>
       </section>
 
-      {/* ACADEMIC TIMELINE */}
       <section className={styles.section}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionEyebrow}>JORNADA EDUCACIONAL</span>
@@ -134,7 +131,6 @@ export default function IntroducaoPage() {
         </div>
       </section>
 
-      {/* CERTIFICATIONS + COURSES & LANGUAGES */}
       <section className={styles.section}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionEyebrow}>QUALIFICAÇÕES</span>
@@ -226,7 +222,6 @@ export default function IntroducaoPage() {
         </div>
       </section>
 
-      {/* SKILLS & TECH ECOSYSTEM */}
       <section id="habilidades" className={styles.section}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionEyebrow}>COMPETÊNCIAS</span>
@@ -304,7 +299,6 @@ export default function IntroducaoPage() {
         </div>
       </section>
 
-      {/* EVENTS & ACTIVITIES */}
       <section className={styles.section}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionEyebrow}>PARTICIPAÇÕES</span>

@@ -142,7 +142,6 @@ export default function AppChrome({ children }) {
     <div className={styles.shell}>
       <div className="portfolio-backdrop" aria-hidden="true" />
 
-      {/* Floating Glass Navbar */}
       <header className={styles.headerWrap}>
         <nav className={styles.navbar} aria-label="Navegação principal">
           <Link href="/" className={styles.brand}>
@@ -216,10 +215,8 @@ export default function AppChrome({ children }) {
         </nav>
       </header>
 
-      {/* Main Content */}
       <div className={styles.mainContent}>{children}</div>
 
-      {/* Modern Footer */}
       <footer className={styles.footer}>
         <div className={styles.footerInner}>
           <div className={styles.footerBrandCol}>
@@ -272,7 +269,6 @@ export default function AppChrome({ children }) {
         </div>
       </footer>
 
-      {/* Global Toast */}
       {toast && (
         <div className={styles.toast} role="status">
           <span className={styles.toastDot} />
@@ -280,7 +276,6 @@ export default function AppChrome({ children }) {
         </div>
       )}
 
-      {/* Command Palette Modal (Ctrl+K) */}
       {paletteOpen && (
         <div
           className={styles.paletteOverlay}
