@@ -1,110 +1,26 @@
-"use strict";
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import styles from "./App.module.css";
-import Link from "next/link";
-import { FaGithub, FaExternalLinkAlt, FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import {
+  FaGithub,
+  FaExternalLinkAlt,
+  FaChevronLeft,
+  FaChevronRight,
+  FaExpand,
+  FaTimes,
+} from "react-icons/fa";
+import { meusProjetos } from "../../data/portfolioData";
 
-const meusProjetos = [
-  {
-    titulo: "Portal de Análise de Dados",
-    descricao: "Ferramenta interativa e API para análise estratégica da balança comercial (exportações e importações) do estado de São Paulo entre os anos de 2013 e 2023.",
-    problemaIdentificado: "Dificuldade na extração, tratamento e visualização unificada de uma grande volumetria de dados brutos sobre as relações comerciais do estado.",
-    solucao: "Interface web responsiva com filtros avançados (NCM, país, cidade) e gráficos interativos, consumindo dados de um banco MySQL populado e tratado via script Python.",
-    tecnologias: "Python, Flask, Pandas, MySQL, Docker, AWS EC2, HTML/CSS/JS",
-    desafios: "Normalização de 10 anos de registros brutos, otimização de queries para retornar top 5 produtos rapidamente e deploy na nuvem utilizando Docker.",
-    resultados: "Implantação de um dashboard funcional em nuvem que auxilia empresas e órgãos a extrair insights rápidos da evolução histórica comercial.",
-    softSkills: [
-      {
-        nome: "Resolução de problemas",
-        descricao: "Aplicada na análise e tratamento de grandes volumes de dados."
-      },
-      {
-        nome: "Organização",
-        descricao: "Necessária para estruturar e manter a consistência das informações."
-      },
-      {
-        nome: "Trabalho em equipe",
-        descricao: "Desenvolvida na colaboração com os integrantes durante todas as etapas do projeto."
-      },
-      {
-        nome: "Visão sistêmica",
-        descricao: "Importante para compreender a relação entre dados, processos e resultados."
-      }
-    ],
-    link: "https://github.com/Kernel-Panic-FatecSjc/KernelPanic-1DSM-API",
-    imagens: ["/paginaInicial1.png", "/sobreProjeto1.png", "/graficosProjeto1.png", "/insightsProjeto1.png", "/top5Projeto1.png"]
-  },
-  {
-    titulo: "Sistema CRM - Newe Log",
-    descricao: "Plataforma desenvolvida para centralizar e padronizar processos administrativos, comerciais e operacionais, garantindo maior controle para a empresa.",
-    problemaIdentificado: "Uso de ferramentas dispersas (Lists e Forms) gerando fragmentação de dados, retrabalho, perda de informações e relatórios imprecisos.",
-    solucao: "Ambiente unificado com gestão de clientes (funil de vendas), automação de eventos, centralização de checklists e dashboards estratégicos em tempo real.",
-    tecnologias: "React, Node.js, MySQL",
-    desafios: "Mapeamento das regras de negócio distribuídas e criação de uma interface intuitiva para unificar processos operacionais complexos.",
-    resultados: "Simplificação no acesso às informações, redução de erros de cadastro e maior eficiência no acompanhamento do fluxo comercial.",
-    softSkills: [
-      {
-        nome: "Comunicação",
-        descricao: "Utilizada para compreender requisitos e alinhar soluções com a equipe."
-      },
-      {
-        nome: "Organização",
-        descricao: "Fundamental para gerenciar funcionalidades e demandas do sistema."
-      },
-      {
-        nome: "Trabalho em equipe",
-        descricao: "Desenvolvida na construção colaborativa do projeto."
-      },
-      {
-        nome: "Criatividade",
-        descricao: "Aplicada na criação de soluções para otimizar processos da empresa."
-      }
-    ],
-    link: "https://github.com/Kernel-Panic-FatecSjc/KernelPanic-2DSM-API",
-    imagens: ["/cadastroClientes2.png", "/agendamentoClientes2.png", "/funilProjeto2.png", "/gestaoProjeto2.png", "/graficosProjeto2.png", "/integracaoProjeto2.png", "/vendedoresProjeto2.png"]
-  },
-  {
-    titulo: "Sistema de Apontamento de Horas - GSW",
-    descricao: "Plataforma corporativa desenvolvida para a GSW Soluções Integradas, centralizando o controle de horas, gestão de projetos e dados financeiros de equipes distribuídas por todo o Brasil.",
-    problemaIdentificado: "Dados dispersos entre planilhas, mensagens e anotações geravam inconsistências, retrabalho e falta de visibilidade sobre como o tempo era distribuído entre projetos — impedindo gestores e o financeiro de tomarem decisões confiáveis.",
-    solucao: "Sistema integrado com três perfis distintos: profissionais registram e acompanham seus apontamentos, gestores validam alocações e monitoram tarefas em tempo real, e o financeiro acessa dados consolidados para auditoria e faturamento.",
-    tecnologias: "Next.js, TypeScript, React, Java, Spring, Spring Cloud, MySQL, Docker, JWT",
-    desafios: "Modelagem de um fluxo multi-perfil com rastreabilidade completa, integração de microserviços com Spring Cloud e garantia de consistência dos dados financeiros em um ambiente de alta volumetria de demandas.",
-    resultados: "Solução construída sprint a sprint a partir de necessidades reais levantadas com o cliente, entregando um fluxo completo de registro → validação → decisão financeira com dados confiáveis para toda a operação da GSW.",
-    softSkills: [
-      {
-        nome: "Resolução de problemas",
-        descricao: "Aplicada na modelagem de fluxos complexos e integração de sistemas."
-      },
-      {
-        nome: "Comunicação",
-        descricao: "Necessária para alinhar requisitos e validar entregas."
-      },
-      {
-        nome: "Trabalho em equipe",
-        descricao: "Desenvolvida na colaboração entre diferentes áreas do projeto."
-      },
-      {
-        nome: "Organização e planejamento",
-        descricao: "Importantes para gerenciar tarefas e entregas ao longo das sprints."
-      },
-      {
-        nome: "Resiliência",
-        descricao: "Fundamental para superar desafios técnicos durante o desenvolvimento."
-      },
-      {
-        nome: "Negociação",
-        descricao: "Utilizada para alinhar prioridades e necessidades do cliente."
-      }
-    ],
-    link: "https://github.com/Kernel-Panic-FatecSjc/KernelPanic-3DSM-API",
-    imagens: ["/usuarios3.jpeg", "/projetos3.jpeg", "/financeiro3.jpeg", "/dashboard3.jpeg"]
-  }
+const filtrosDisponiveis = [
+  "Todos",
+  "Full-Stack",
+  "IoT & Dados",
+  "Node / Next.js",
+  "Java / Spring",
 ];
 
-function ProjectCarousel({ imagens }) {
+function ProjectCarousel({ imagens, legendas, titulo, onExpand }) {
   const [currentIdx, setCurrentIdx] = useState(0);
 
   if (!imagens || imagens.length === 0) return null;
@@ -117,90 +33,359 @@ function ProjectCarousel({ imagens }) {
     setCurrentIdx((prev) => (prev === 0 ? imagens.length - 1 : prev - 1));
   };
 
+  const legendaAtual =
+    legendas && legendas[currentIdx]
+      ? legendas[currentIdx]
+      : `Visualização ${currentIdx + 1} — ${titulo}`;
+
   return (
-    <div className={styles.carouselContainer}>
-      <div className={styles.carouselInner}>
-        <img 
-          src={imagens[currentIdx]} 
-          alt="Screenshot do projeto" 
-          className={styles.carouselImage} 
-        />
+    <div className={styles.mediaWrapper}>
+      <div className={styles.browserTop}>
+        <div className={styles.windowDots}>
+          <span className={styles.dotR} />
+          <span className={styles.dotY} />
+          <span className={styles.dotG} />
+        </div>
+        <span className={styles.slideCounter}>
+          Tela {currentIdx + 1} de {imagens.length}
+        </span>
+        <button
+          type="button"
+          onClick={() => onExpand(imagens, legendas, currentIdx, titulo)}
+          className={styles.expandBtn}
+          title="Ampliar imagem em tela cheia"
+        >
+          <FaExpand />
+          <span>Ampliar</span>
+        </button>
       </div>
 
-      {imagens.length > 1 && (
-        <>
-          <button onClick={prevSlide} className={`${styles.carouselBtn} ${styles.prev}`}>
-            <FaChevronLeft />
-          </button>
-          <button onClick={nextSlide} className={`${styles.carouselBtn} ${styles.next}`}>
-            <FaChevronRight />
-          </button>
-          
+      <div className={styles.carouselViewport}>
+        <img
+          src={imagens[currentIdx]}
+          alt={legendaAtual}
+          className={styles.carouselImage}
+          onClick={() => onExpand(imagens, legendas, currentIdx, titulo)}
+        />
+
+        {imagens.length > 1 && (
+          <>
+            <button
+              type="button"
+              onClick={prevSlide}
+              className={`${styles.carouselBtn} ${styles.prev}`}
+              aria-label="Imagem anterior"
+            >
+              <FaChevronLeft />
+            </button>
+            <button
+              type="button"
+              onClick={nextSlide}
+              className={`${styles.carouselBtn} ${styles.next}`}
+              aria-label="Próxima imagem"
+            >
+              <FaChevronRight />
+            </button>
+          </>
+        )}
+      </div>
+
+      <div className={styles.carouselFooter}>
+        <p className={styles.captionText}>{legendaAtual}</p>
+        {imagens.length > 1 && (
           <div className={styles.indicators}>
             {imagens.map((_, i) => (
-              <span 
-                key={i} 
-                className={`${styles.indicator} ${i === currentIdx ? styles.activeIndicator : ""}`}
+              <button
+                key={i}
+                type="button"
+                aria-label={`Ir para tela ${i + 1}`}
+                className={`${styles.indicator} ${
+                  i === currentIdx ? styles.activeIndicator : ""
+                }`}
                 onClick={() => setCurrentIdx(i)}
               />
             ))}
           </div>
-        </>
-      )}
+        )}
+      </div>
     </div>
   );
 }
 
-function projetoPage() {
+export default function ProjetosPage() {
+  const [filtroAtivo, setFiltroAtivo] = useState("Todos");
+  const [lightbox, setLightbox] = useState(null);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (!lightbox) return;
+      if (e.key === "Escape") setLightbox(null);
+      if (e.key === "ArrowRight") {
+        setLightbox((prev) => ({
+          ...prev,
+          idx: prev.idx === prev.imagens.length - 1 ? 0 : prev.idx + 1,
+        }));
+      }
+      if (e.key === "ArrowLeft") {
+        setLightbox((prev) => ({
+          ...prev,
+          idx: prev.idx === 0 ? prev.imagens.length - 1 : prev.idx - 1,
+        }));
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [lightbox]);
+
+  const projetosFiltrados =
+    filtroAtivo === "Todos"
+      ? meusProjetos
+      : meusProjetos.filter((p) => p.categorias?.includes(filtroAtivo));
+
   return (
-    <main className={styles.containerGeral}>
-      <div className={styles.backContainer}>
-        <Link href="/" className={styles.buttonHome}>
-          ← Voltar
-        </Link>
-      </div>
-
-      <div className={styles.content}>
-        <p className={styles.greeting}>PORTFÓLIO</p>
+    <main className={styles.pageWrap}>
+      <header className={styles.pageHeader}>
+        <span className={styles.eyebrow}>PORTFÓLIO</span>
         <h1 className={styles.title}>Meus Projetos</h1>
+        <p className={styles.subtitle}>
+          Soluções desenvolvidas em ciclos ágeis (Scrum) para parceiros reais em
+          parceria com a FATEC São José dos Campos — do levantamento de requisitos
+          à entrega em nuvem com testes automatizados.
+        </p>
 
-        <div className={styles.projectsGrid}>
-          {meusProjetos.map((projeto, index) => (
-            <div key={index} className={styles.projectCard}>
-              <ProjectCarousel imagens={projeto.imagens} />
-              <div className={styles.projectDetails}>
-                <h2>{projeto.titulo}</h2>
-                <p><strong>Descrição:</strong> {projeto.descricao}</p>
-                <p><strong>Problema Identificado:</strong> {projeto.problemaIdentificado}</p>
-                <p><strong>Solução Desenvolvida:</strong> {projeto.solucao}</p>
-                <p><strong>Tecnologias Utilizadas:</strong> {projeto.tecnologias}</p>
-                <p><strong>Desafios Técnicos:</strong> {projeto.desafios}</p>
-                <p><strong>Soft Skills Desenvolvidas:</strong></p>
-                <ul>
-                  {projeto.softSkills.map((skill, i) => (
-                    <li key={i}>
-                      <strong>{skill.nome}:</strong> {skill.descricao}
-                    </li>
-                  ))}
-                </ul>
-                <p><strong>Resultados Obtidos:</strong> {projeto.resultados}</p>
-                
-                <a 
-                  href={projeto.link} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className={styles.projectLink}
-                >
-                  <FaGithub /> Ver Código / Projeto <FaExternalLinkAlt style={{ fontSize: "0.8rem" }} />
-                </a>
-              </div>
-
-            </div>
+        <div className={styles.filterBar} role="tablist" aria-label="Filtrar projetos">
+          {filtrosDisponiveis.map((cat) => (
+            <button
+              key={cat}
+              type="button"
+              onClick={() => setFiltroAtivo(cat)}
+              className={`${styles.filterChip} ${
+                filtroAtivo === cat ? styles.filterActive : ""
+              }`}
+            >
+              {cat}
+            </button>
           ))}
         </div>
+      </header>
+
+      <div className={styles.projectsStack}>
+        {projetosFiltrados.map((projeto) => (
+          <article
+            key={projeto.id}
+            id={projeto.id}
+            className={`${styles.caseCard} ${
+              projeto.destaque ? styles.caseCardFeatured : ""
+            }`}
+          >
+            {/* Top Header */}
+            <div className={styles.caseTopBar}>
+              <div className={styles.metaBadges}>
+                {projeto.destaque && (
+                  <span className={styles.highlightBadge}>{projeto.badge}</span>
+                )}
+                <span className={styles.semesterBadge}>{projeto.semestre}</span>
+                <span className={styles.partnerBadge}>
+                  Parceiro: <strong>{projeto.parceiro}</strong>
+                </span>
+                <span className={styles.teamBadge}>{projeto.equipe}</span>
+              </div>
+
+              <div className={styles.repoLinksGroup}>
+                {projeto.linksExtras?.map((extra) => (
+                  <a
+                    key={extra.url}
+                    href={extra.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.secondaryRepoBtn}
+                  >
+                    <FaGithub />
+                    <span>{extra.label}</span>
+                  </a>
+                ))}
+                <a
+                  href={projeto.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.primaryRepoBtn}
+                >
+                  <FaGithub />
+                  <span>Ver Código / Projeto</span>
+                  <FaExternalLinkAlt className={styles.extSmall} />
+                </a>
+              </div>
+            </div>
+
+            <div className={styles.caseHeadlineBlock}>
+              <h2 className={styles.caseTitle}>{projeto.titulo}</h2>
+              <p className={styles.caseLead}>{projeto.descricao}</p>
+
+              <div className={styles.techBadgesWrap}>
+                {projeto.tecnologiasLista.map((tech) => (
+                  <span key={tech} className={styles.techPill}>
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Interactive Carousel */}
+            <ProjectCarousel
+              imagens={projeto.imagens}
+              legendas={projeto.legendasImagens}
+              titulo={projeto.titulo}
+              onExpand={(imgs, legs, idx, tit) =>
+                setLightbox({ imagens: imgs, legendas: legs, idx, titulo: tit })
+              }
+            />
+
+            {/* 4-Pillar Engineering Breakdown */}
+            <div className={styles.pillarsGrid}>
+              <div className={styles.pillarBox}>
+                <div className={styles.pillarHeader}>
+                  <span className={styles.pillarBar} />
+                  <h3>Problema Identificado</h3>
+                </div>
+                <p>{projeto.problemaIdentificado}</p>
+              </div>
+
+              <div className={styles.pillarBox}>
+                <div className={styles.pillarHeader}>
+                  <span className={styles.pillarBar} />
+                  <h3>Solução Desenvolvida</h3>
+                </div>
+                <p>{projeto.solucao}</p>
+              </div>
+
+              <div className={styles.pillarBox}>
+                <div className={styles.pillarHeader}>
+                  <span className={styles.pillarBar} />
+                  <h3>Desafios Técnicos</h3>
+                </div>
+                <p>{projeto.desafios}</p>
+              </div>
+
+              <div className={styles.pillarBox}>
+                <div className={styles.pillarHeader}>
+                  <span className={styles.pillarBar} />
+                  <h3>Resultados Obtidos</h3>
+                </div>
+                <p>{projeto.resultados}</p>
+              </div>
+            </div>
+
+            {/* Personal Engineering Contributions */}
+            {projeto.minhaAtuacao && (
+              <div className={styles.contributionBox}>
+                <div className={styles.contributionTitleRow}>
+                  <span className={styles.pillarBar} />
+                  <h3>Minha Atuação &amp; Entregas Diretas</h3>
+                </div>
+                <ul className={styles.contributionList}>
+                  {projeto.minhaAtuacao.map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Soft Skills Applied */}
+            <div className={styles.softSkillsSection}>
+              <div className={styles.softSkillsHeader}>
+                <h3>Soft Skills Desenvolvidas</h3>
+              </div>
+              <div className={styles.softSkillsGrid}>
+                {projeto.softSkills.map((skill, i) => (
+                  <div key={i} className={styles.softSkillCard}>
+                    <strong>{skill.nome}</strong>
+                    <span>{skill.descricao}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+        ))}
       </div>
+
+      {/* Fullscreen Lightbox */}
+      {lightbox && (
+        <div
+          className={styles.lightboxOverlay}
+          onClick={() => setLightbox(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Visualização ampliada"
+        >
+          <div
+            className={styles.lightboxInner}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className={styles.lightboxTop}>
+              <div>
+                <strong>{lightbox.titulo}</strong>
+                <span className={styles.lightboxSub}>
+                  {lightbox.legendas?.[lightbox.idx] ||
+                    `Imagem ${lightbox.idx + 1}`}
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setLightbox(null)}
+                className={styles.lightboxClose}
+                aria-label="Fechar visualização"
+              >
+                <FaTimes />
+              </button>
+            </div>
+
+            <div className={styles.lightboxStage}>
+              <img
+                src={lightbox.imagens[lightbox.idx]}
+                alt={lightbox.titulo}
+                className={styles.lightboxImg}
+              />
+
+              {lightbox.imagens.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setLightbox((prev) => ({
+                        ...prev,
+                        idx:
+                          prev.idx === 0
+                            ? prev.imagens.length - 1
+                            : prev.idx - 1,
+                      }))
+                    }
+                    className={`${styles.carouselBtn} ${styles.prev}`}
+                    style={{ opacity: 1 }}
+                  >
+                    <FaChevronLeft />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setLightbox((prev) => ({
+                        ...prev,
+                        idx:
+                          prev.idx === prev.imagens.length - 1
+                            ? 0
+                            : prev.idx + 1,
+                      }))
+                    }
+                    className={`${styles.carouselBtn} ${styles.next}`}
+                    style={{ opacity: 1 }}
+                  >
+                    <FaChevronRight />
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 }
-
-export default projetoPage;

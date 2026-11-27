@@ -1,38 +1,34 @@
-# Vinícius Leite | Portfólio
+# Vinícius Leite | Portfólio de Engenharia de Software
 
-Site pessoal para apresentar minha trajetória como desenvolvedor Full-Stack (foco em Front-End) e reunir os principais projetos que já desenvolvi.
+Portfólio pessoal desenvolvido para apresentar minha trajetória como desenvolvedor **Full-Stack** (com foco em **Front-End moderno** e **Qualidade de Software**) e documentar os estudos de caso dos sistemas construídos para parceiros reais na **FATEC São José dos Campos**.
 
 **Acesse:** [portfoliovinislvleite.vercel.app](https://portfoliovinislvleite.vercel.app/)
 
-## Sobre
+## Destaques do Portfólio
 
-Estudante de Desenvolvimento de Software Multiplataforma (DSM) na FATEC São José dos Campos e desenvolvedor na equipe KernelPanic, atuando em sistemas de gestão empresarial com Java Spring Boot (microsserviços) e React/Next.js.
+- **Arquitetura Bento Grid Assimétrica:** Visão executiva com métricas de impacto, terminal interativo, status de disponibilidade e vitrine principal.
+- **Command Palette (`Ctrl + K`):** Navegação rápida inspirada em ferramentas modernas de desenvolvimento para buscar projetos, abrir redes ou copiar contatos.
+- **Estudos de Caso Interativos:** Detalhamento de problema, arquitetura, desafios técnicos, atuação individual, soft skills e galeria com Lightbox em tela cheia.
 
-Este portfólio reúne:
+## Projetos em Destaque
 
-- Apresentação pessoal e stack de tecnologias
-- Projetos acadêmicos e profissionais, incluindo sistemas desenvolvidos para clientes reais em parceria com a FATEC
-- Formas de contato (e-mail, telefone, GitHub e LinkedIn)
+1. **AgroClima 360 — Monitoramento Meteorológico IoT (4º DSM • 2026 • Parceiro: Tecsus)**
+   - Solução IoT ponta a ponta com ESP32, MQTT (Mosquitto), Python + Redis Streams, Node.js + Fastify (monólito modular com RBAC), PostgreSQL, Next.js 16 e Vitest (CI/CD).
+   - Repositório: [Vulture-API/API-DSM-4SEMESTRE-2026](https://github.com/Vulture-API/API-DSM-4SEMESTRE-2026)
+2. **Sistema de Apontamento de Horas — GSW (3º DSM • 2026)**
+   - Plataforma multi-perfil em microsserviços com Next.js, TypeScript, Java Spring Boot / Spring Cloud, MySQL e Docker.
+3. **Sistema CRM — Newe Log (2º DSM • 2025)**
+   - Plataforma comercial e operacional unificada em React, Node.js e MySQL.
+4. **Portal de Análise de Dados — Balança Comercial SP (1º DSM • 2025)**
+   - Dashboard analítico em nuvem com Python, Flask, Pandas, MySQL, Docker e AWS EC2.
 
-## Tecnologias utilizadas
+## Stack do Portfólio
 
-- [Next.js](https://nextjs.org/)
-- React
-- CSS Modules
-- Tema dark, layout responsivo
+- **Framework:** Next.js 16 (App Router) + React 19
+- **Tipografia & Estilo:** Geist Sans & Geist Mono, CSS Modules + Tailwind CSS 4
+- **Deploy:** Vercel
 
-## Estrutura
-
-```
-frontend/
-├── app/
-│   ├── page.js          # Home
-│   ├── introducao/       # Sobre mim
-│   └── projetos/         # Vitrine de projetos
-└── ...
-```
-
-## Rodando localmente
+## Executando localmente
 
 ```bash
 cd frontend
@@ -40,14 +36,10 @@ npm install
 npm run dev
 ```
 
-Abra [http://localhost:3000](http://localhost:3000) no navegador.
-
-## Deploy
-
-Publicado na [Vercel](https://vercel.com/), com deploy automático a partir da branch `main`.
+Abra `http://localhost:3000` no navegador.
 
 ## Contato
 
-- E-mail: contato.vinips25@outlook.com
-- LinkedIn: [Vinícius Leite](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
-- GitHub: [vinislvleite](https://github.com/vinislvleite)
+- **E-mail:** contato.vinips25@outlook.com
+- **LinkedIn:** [Vinícius Leite](https://www.linkedin.com/in/vin%C3%ADcius-leite-4792b02ba/)
+- **GitHub:** [@vinislvleite](https://github.com/vinislvleite)

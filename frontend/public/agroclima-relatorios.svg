@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="forestGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2a1d"/>
+      <stop offset="100%" stop-color="#153a28"/>
+    </linearGradient>
+    <filter id="cardShadow2" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#18201a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="#f4f3ee"/>
+  <rect width="1280" height="215" fill="url(#forestGrad2)"/>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="#2a4d3d" stroke-width="1"/>
+
+  <!-- Topbar -->
+  <circle cx="54" cy="32" r="14" fill="#2f8050"/>
+  <text x="78" y="38" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">AgroClima 360</text>
+  <text x="350" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#b0dabd">Monitoramento</text>
+  <text x="475" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#b0dabd">Propriedades</text>
+  <text x="585" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#b0dabd">Estações</text>
+  <rect x="662" y="16" width="104" height="32" rx="8" fill="#1d5331"/>
+  <text x="714" y="36" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Relatórios</text>
+  <text x="792" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#b0dabd">Alertas</text>
+
+  <!-- Header Title & Export Buttons -->
+  <text x="48" y="108" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#93d3a6">ANÁLISE HISTÓRICA &amp; AUDITORIA CLIMÁTICA</text>
+  <text x="48" y="142" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Relatórios Consolidados</text>
+
+  <rect x="932" y="108" width="142" height="40" rx="10" fill="#18432a" stroke="#56a36f"/>
+  <text x="1003" y="133" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#ecf6ef">Exportar JSON</text>
+
+  <rect x="1088" y="108" width="144" height="40" rx="10" fill="#ffffff"/>
+  <text x="1160" y="133" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f2a1d">Exportar CSV</text>
+
+  <!-- Filter Bar Card -->
+  <g filter="url(#cardShadow2)">
+    <rect x="48" y="172" width="1184" height="96" rx="16" fill="#ffffff" stroke="#e4e2d9"/>
+    <text x="76" y="202" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#58605a">PERÍODO DE ANÁLISE</text>
+    <rect x="76" y="212" width="250" height="38" rx="8" fill="#f4f3ee" stroke="#cfccc0"/>
+    <text x="94" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#18201a">01/11/2026 — 25/11/2026</text>
+
+    <text x="352" y="202" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#58605a">PROPRIEDADE AGRÍCOLA</text>
+    <rect x="352" y="212" width="260" height="38" rx="8" fill="#f4f3ee" stroke="#cfccc0"/>
+    <text x="370" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#18201a">Fazenda Santa Clara (4 estações)</text>
+
+    <text x="638" y="202" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#58605a">ESTAÇÃO METEOROLÓGICA</text>
+    <rect x="638" y="212" width="230" height="38" rx="8" fill="#f4f3ee" stroke="#cfccc0"/>
+    <text x="656" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#18201a">Todas as Estações ▾</text>
+
+    <text x="894" y="202" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#58605a">AGREGAÇÃO</text>
+    <rect x="894" y="212" width="144" height="38" rx="8" fill="#f4f3ee" stroke="#cfccc0"/>
+    <text x="912" y="236" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#18201a">Diária (24h) ▾</text>
+
+    <rect x="1058" y="212" width="148" height="38" rx="8" fill="#2f8050"/>
+    <text x="1132" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Gerar Relatório</text>
+  </g>
+
+  <!-- Consolidated Table Card -->
+  <g filter="url(#cardShadow2)">
+    <rect x="48" y="292" width="1184" height="468" rx="16" fill="#ffffff" stroke="#e4e2d9"/>
+    <text x="76" y="334" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#18201a">Registros Consolidados por Estação e Parâmetro</text>
+    <rect x="1028" y="314" width="176" height="26" rx="13" fill="#e3f3e8"/>
+    <text x="1116" y="331" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#16703f">1.420 leituras processadas</text>
+
+    <!-- Table Header -->
+    <rect x="72" y="354" width="1136" height="40" rx="8" fill="#efeee7"/>
+    <g font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#58605a">
+      <text x="94" y="379">DATA / PERÍODO</text>
+      <text x="256" y="379">ESTAÇÃO</text>
+      <text x="468" y="379">TEMP. MÉDIA</text>
+      <text x="608" y="379">MÍN / MÁX</text>
+      <text x="760" y="379">UMIDADE MÉDIA</text>
+      <text x="916" y="379">CHUVA (MM)</text>
+      <text x="1064" y="379">INTEGRIDADE</text>
+    </g>
+
+    <!-- Rows -->
+    <g font-family="system-ui, sans-serif" font-size="13" fill="#18201a">
+      <line x1="72" y1="450" x2="1208" y2="450" stroke="#efeee7"/>
+      <text x="94" y="428" font-weight="600">25/11/2026</text>
+      <text x="256" y="428">EST-01 • Talhão Norte</text>
+      <text x="468" y="428" font-weight="700">24.8 °C</text>
+      <text x="608" y="428" fill="#58605a">18.4° / 29.1°</text>
+      <text x="760" y="428">67.2 %</text>
+      <text x="916" y="428">4.6 mm</text>
+      <rect x="1060" y="411" width="110" height="24" rx="12" fill="#e3f3e8"/>
+      <text x="1115" y="427" text-anchor="middle" font-size="11" font-weight="700" fill="#16703f">100% Válido</text>
+
+      <line x1="72" y1="508" x2="1208" y2="508" stroke="#efeee7"/>
+      <text x="94" y="486" font-weight="600">25/11/2026</text>
+      <text x="256" y="486">EST-02 • Reserva Leste</text>
+      <text x="468" y="486" font-weight="700">23.9 °C</text>
+      <text x="608" y="486" fill="#58605a">17.9° / 28.0°</text>
+      <text x="760" y="486">71.5 %</text>
+      <text x="916" y="486">6.2 mm</text>
+      <rect x="1060" y="469" width="110" height="24" rx="12" fill="#e3f3e8"/>
+      <text x="1115" y="485" text-anchor="middle" font-size="11" font-weight="700" fill="#16703f">100% Válido</text>
+
+      <line x1="72" y1="566" x2="1208" y2="566" stroke="#efeee7"/>
+      <text x="94" y="544" font-weight="600">24/11/2026</text>
+      <text x="256" y="544">EST-03 • Talhão Sul</text>
+      <text x="468" y="544" font-weight="700">25.4 °C</text>
+      <text x="608" y="544" fill="#58605a">19.1° / 30.6°</text>
+      <text x="760" y="544">64.0 %</text>
+      <text x="916" y="544">15.8 mm</text>
+      <rect x="1060" y="527" width="110" height="24" rx="12" fill="#fcf1dc"/>
+      <text x="1115" y="543" text-anchor="middle" font-size="11" font-weight="700" fill="#94560a">98.6% Válido</text>
+
+      <line x1="72" y1="624" x2="1208" y2="624" stroke="#efeee7"/>
+      <text x="94" y="602" font-weight="600">24/11/2026</text>
+      <text x="256" y="602">EST-04 • Sede Irrigação</text>
+      <text x="468" y="602" font-weight="700">24.2 °C</text>
+      <text x="608" y="602" fill="#58605a">18.0° / 28.7°</text>
+      <text x="760" y="602">69.8 %</text>
+      <text x="916" y="602">2.1 mm</text>
+      <rect x="1060" y="585" width="110" height="24" rx="12" fill="#e3f3e8"/>
+      <text x="1115" y="601" text-anchor="middle" font-size="11" font-weight="700" fill="#16703f">100% Válido</text>
+
+      <line x1="72" y1="682" x2="1208" y2="682" stroke="#efeee7"/>
+      <text x="94" y="660" font-weight="600">23/11/2026</text>
+      <text x="256" y="660">EST-01 • Talhão Norte</text>
+      <text x="468" y="660" font-weight="700">23.5 °C</text>
+      <text x="608" y="660" fill="#58605a">17.2° / 27.8°</text>
+      <text x="760" y="660">72.1 %</text>
+      <text x="916" y="660">0.0 mm</text>
+      <rect x="1060" y="643" width="110" height="24" rx="12" fill="#e3f3e8"/>
+      <text x="1115" y="659" text-anchor="middle" font-size="11" font-weight="700" fill="#16703f">100% Válido</text>
+    </g>
+
+    <!-- Footer Pagination -->
+    <text x="94" y="728" font-family="system-ui, sans-serif" font-size="12" fill="#58605a">Exibindo 1–5 de 96 agregações diárias • Escopo RBAC validado (`monitoring.read`)</text>
+    <rect x="1078" y="708" width="56" height="30" rx="6" fill="#efeee7"/>
+    <text x="1106" y="728" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#58605a">Ant.</text>
+    <rect x="1142" y="708" width="64" height="30" rx="6" fill="#0f2a1d"/>
+    <text x="1174" y="728" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Próx.</text>
+  </g>
+</svg>

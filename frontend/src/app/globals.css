@@ -1,23 +1,86 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-obsidian: #080510;
+  --bg-surface: rgba(18, 12, 32, 0.78);
+  --bg-surface-hover: rgba(26, 17, 46, 0.92);
+  --bg-elevated: #140c24;
+  --border-subtle: rgba(216, 180, 254, 0.1);
+  --border-strong: rgba(216, 180, 254, 0.2);
+  --border-accent: rgba(168, 85, 247, 0.5);
+  --text-primary: #faf5ff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent-purple: #9333ea;
+  --accent-violet: #a855f7;
+  --accent-lavender: #c084fc;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(168, 85, 247, 0.38);
+  color: #ffffff;
+}
+
+/* Ambient purple aurora & subtle architectural grid */
+.portfolio-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--bg-obsidian);
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% -12%, rgba(147, 51, 234, 0.26), transparent),
+    radial-gradient(ellipse 50% 45% at 88% 22%, rgba(168, 85, 247, 0.14), transparent),
+    radial-gradient(ellipse 60% 50% at 12% 88%, rgba(109, 40, 217, 0.2), transparent),
+    linear-gradient(to right, rgba(216, 180, 254, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 180, 254, 0.028) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+}
+
+.portfolio-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 35%, transparent 28%, #080510 92%);
 }
 
 nextjs-portal {
   display: none;
+}
+
+/* Custom sleek purple scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080510;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b184a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4c2882;
 }
