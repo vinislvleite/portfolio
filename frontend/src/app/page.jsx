@@ -211,7 +211,7 @@ export default function HomePage() {
               <span className={styles.browserUrl}>agroclima360.vulture.dev/dashboard</span>
             </div>
             <img
-              src={projetoDestaque.imagens[0]}
+              src={projetoDestaque.imagemCapa || projetoDestaque.imagens[0]}
               alt="Preview do portal AgroClima 360"
               className={styles.flagshipImage}
             />
